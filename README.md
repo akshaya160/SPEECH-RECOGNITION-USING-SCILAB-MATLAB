@@ -71,9 +71,10 @@ disp("✅ Waveforms plotted successfully.");
 
 ## OUTPUT: 
 
-![Uploading image.png…]()
+<img width="948" height="509" alt="image" src="https://github.com/user-attachments/assets/7fb7ba81-4d4d-4c8f-8212-ee598537aa44" />
 
-![Uploading image.png…]()
+<img width="1000" height="586" alt="image" src="https://github.com/user-attachments/assets/58f2b484-6cd6-4046-9c47-278984f393dd" />
+
 
 ## RESULT: 
 Thus the speech recognition using SCILAB was performed and verified.
